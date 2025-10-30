@@ -1,0 +1,1 @@
+"# primeiro-repositorio"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/enrico20061206/primeiro-repositorio.gitgit push -u origin main
